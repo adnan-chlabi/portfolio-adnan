@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adnan Chlabi – Portfolio</title>
+<link rel="icon" href="coeur.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <div class="langues">
+    <button id="b-fr" onclick="langue('fr')">FR</button><button id="b-en" onclick="langue('en')">EN</button>
+  </div>
+
+  <div class="accueil">
+    <img class="coeur" src="coeur.svg" alt="">
+    <h1>ADNAN CHLABI</h1>
+    <p class="role"><span class="fr">Étudiant en 3e année de BUT Informatique</span><span class="en">3rd-year Computer Science student (BUT Informatique)</span></p>
+  </div>
+
+  <div class="boite dialogue">
+    <p class="fr">* Adnan Chlabi vous barre la route.</p><p class="en">* Adnan Chlabi blocks your way.</p>
+    <p class="fr">* Étudiant en informatique, il aime comprendre comment les choses fonctionnent.</p><p class="en">* A computer science student, he likes figuring out how things work.</p>
+  </div>
+
+  <div class="menu">
+    <button data-p="projets" onclick="afficher('projets')"><span class="fr">PROJETS</span><span class="en">PROJECTS</span></button>
+    <button data-p="profil" onclick="afficher('profil')"><span class="fr">PROFIL</span><span class="en">PROFILE</span></button>
+    <button data-p="competences" onclick="afficher('competences')"><span class="fr">COMPÉTENCES</span><span class="en">SKILLS</span></button>
+    <button data-p="contact" onclick="afficher('contact')">CONTACT</button>
+  </div>
+
+  <div class="boite panneau" id="projets">
+    <h2><span class="fr">PROJETS</span><span class="en">PROJECTS</span></h2>
+    <h3><span class="fr">ÉCOLE</span><span class="en">SCHOOL</span></h3>
+      <a class="carte" href="projets/ilipack.html">
+        <span class="statut"><span class="fr">Stage · 2025</span><span class="en">Internship · 2025</span></span>
+        <h4><span class="fr">ILIPACK</span><span class="en">ILIPACK</span></h4>
+        <p class="meta"><span class="fr">Stage au CRI de l'IUT de Castres · avril à juin 2025</span><span class="en">Internship at the CRI of IUT de Castres · April to June 2025</span></p>
+        <p class="fr">Application web de gestion des tests de qualification d'emballages, qui remplace un suivi sous Excel.</p><p class="en">Web application to manage packaging qualification tests, replacing an Excel-based tracking system.</p>
+        <ul class="tags"><li>Node.js</li><li>Express</li><li>MariaDB</li><li>JavaScript</li><li>Chart.js</li></ul>
+        <p class="voir"><span class="fr">▶ Voir le projet</span><span class="en">▶ View the project</span></p>
+      </a>
+      <a class="carte" href="projets/roadtripbuddy.html">
+        <span class="statut"><span class="fr">Projet de BUT</span><span class="en">School project</span></span>
+        <h4><span class="fr">RoadtripBuddy</span><span class="en">RoadtripBuddy</span></h4>
+        <p class="meta"><span class="fr">Projet de BUT Informatique (SAE)</span><span class="en">BUT Informatique project (SAE)</span></p>
+        <p class="fr">Application web de parcours d'itinéraires. Architecture, modèle de données, intégrité et sécurité des données.</p><p class="en">Web application for road-trip routes. Architecture, data model, data integrity and security.</p>
+        <ul class="tags"><li><span class="fr">Modèle de données</span><span class="en">Data model</span></li><li><span class="fr">Sécurité</span><span class="en">Security</span></li></ul>
+        <p class="voir"><span class="fr">▶ Voir le projet</span><span class="en">▶ View the project</span></p>
+      </a>
+      <a class="carte encours" href="projets/sae-en-cours.html">
+        <span class="statut"><span class="fr">En cours</span><span class="en">In progress</span></span>
+        <h4><span class="fr">SAE en cours</span><span class="en">Current SAE</span></h4>
+        <p class="meta"><span class="fr">Projet de BUT Informatique</span><span class="en">BUT Informatique project</span></p>
+        <p class="fr">Description à venir.</p><p class="en">Description coming soon.</p>
+        <p class="voir"><span class="fr">▶ Voir le projet</span><span class="en">▶ View the project</span></p>
+      </a>
+
+    <h3><span class="fr">PERSO</span><span class="en">PERSONAL</span></h3>
+      <a class="carte encours" href="projets/jeu-unity.html">
+        <span class="statut"><span class="fr">En cours</span><span class="en">In progress</span></span>
+        <h4><span class="fr">Mini-jeu Unity 2D</span><span class="en">2D Unity mini-game</span></h4>
+        <p class="meta"><span class="fr">Jeu vidéo · C#</span><span class="en">Video game · C#</span></p>
+        <p class="fr">Un petit combat 2D où l'on esquive des attaques dans une boîte. Sprites dessinés à la main, jouable dans le navigateur.</p><p class="en">A small 2D battle where you dodge attacks inside a box. Hand-drawn sprites, playable in the browser.</p>
+        <ul class="tags"><li>C#</li><li>Unity</li></ul>
+        <p class="voir"><span class="fr">▶ Voir le projet</span><span class="en">▶ View the project</span></p>
+      </a>
+      <a class="carte encours" href="projets/analyse-logs.html">
+        <span class="statut"><span class="fr">En cours</span><span class="en">In progress</span></span>
+        <h4><span class="fr">Analyseur de logs de sécurité</span><span class="en">Security log analyzer</span></h4>
+        <p class="meta"><span class="fr">Sécurité · données</span><span class="en">Security · data</span></p>
+        <p class="fr">Lit des fichiers de logs, repère les connexions suspectes, enregistre les alertes en base et les affiche sur un tableau de bord.</p><p class="en">Reads log files, spots suspicious logins, stores alerts in a database and shows them on a dashboard.</p>
+        <ul class="tags"><li>Python</li><li>SQL</li><li>SQLite</li></ul>
+        <p class="voir"><span class="fr">▶ Voir le projet</span><span class="en">▶ View the project</span></p>
+      </a>
+      <a class="carte encours" href="projets/evenements.html">
+        <span class="statut"><span class="fr">En cours</span><span class="en">In progress</span></span>
+        <h4><span class="fr">Gestion d'événements</span><span class="en">Event management</span></h4>
+        <p class="meta"><span class="fr">Web · événementiel</span><span class="en">Web · events</span></p>
+        <p class="fr">Application web pour gérer un événement musical : programmation, artistes et billetterie.</p><p class="en">Web application to run a music event: schedule, artists and ticketing.</p>
+        <ul class="tags"><li>PHP</li><li>Symfony</li><li>SQL</li></ul>
+        <p class="voir"><span class="fr">▶ Voir le projet</span><span class="en">▶ View the project</span></p>
+      </a>
+  </div>
+
+  <div class="boite panneau" id="profil" hidden>
+    <h2><span class="fr">PROFIL</span><span class="en">PROFILE</span></h2>
+    <p class="fr">Étudiant en BUT Informatique à l'IUT de Castres (Université de Toulouse), rigoureux, autonome et habitué à respecter des délais.</p><p class="en">Computer Science student at IUT de Castres (University of Toulouse). Rigorous, autonomous and used to meeting deadlines.</p>
+    <h3><span class="fr">PARCOURS</span><span class="en">BACKGROUND</span></h3>
+    <dl class="infos"><dt><span class="fr">Depuis 2024</span><span class="en">Since 2024</span></dt><dd><span class="fr">BUT Informatique, IUT de Castres</span><span class="en">BUT Informatique (Computer Science), IUT de Castres</span></dd><dt>2023 – 2024</dt><dd><span class="fr">UPPSITECH, prépa scientifique intégrée, INSA Toulouse</span><span class="en">UPPSITECH, integrated science prep program, INSA Toulouse</span></dd><dt>2023</dt><dd><span class="fr">Baccalauréat général, spécialités NSI et physique-chimie</span><span class="en">French general baccalaureate, Computer Science and Physics-Chemistry specialties</span></dd></dl>
+    <h3><span class="fr">LANGUES</span><span class="en">LANGUAGES</span></h3>
+    <dl class="infos"><dt><span class="fr">Français</span><span class="en">French</span></dt><dd><span class="fr">langue maternelle</span><span class="en">native</span></dd><dt><span class="fr">Anglais</span><span class="en">English</span></dt><dd>B1</dd><dt><span class="fr">Espagnol</span><span class="en">Spanish</span></dt><dd>A2+</dd><dt><span class="fr">Arabe</span><span class="en">Arabic</span></dt><dd>A2</dd></dl>
+    <h3><span class="fr">HORS DU CLAVIER</span><span class="en">AWAY FROM KEYBOARD</span></h3>
+    <p class="fr">Street-workout, basketball, voyage, musique (ukulélé, guitare).</p><p class="en">Street workout, basketball, travel, music (ukulele, guitar).</p>
+  </div>
+
+  <div class="boite panneau" id="competences" hidden>
+    <h2><span class="fr">COMPÉTENCES</span><span class="en">SKILLS</span></h2>
+      <div class="groupe">
+        <div class="titre"><span class="fr">LANGAGES</span><span class="en">LANGUAGES</span></div>
+        <ul class="tags"><li><span class="fr">Java</span><span class="en">Java</span></li><li><span class="fr">JavaSwing</span><span class="en">JavaSwing</span></li><li><span class="fr">Python</span><span class="en">Python</span></li><li><span class="fr">C#</span><span class="en">C#</span></li><li><span class="fr">JavaScript</span><span class="en">JavaScript</span></li><li><span class="fr">PHP</span><span class="en">PHP</span></li><li><span class="fr">SQL</span><span class="en">SQL</span></li><li><span class="fr">PL/SQL</span><span class="en">PL/SQL</span></li><li><span class="fr">Shell</span><span class="en">Shell</span></li></ul>
+      </div>
+      <div class="groupe">
+        <div class="titre"><span class="fr">JEUX VIDÉO</span><span class="en">VIDEO GAMES</span></div>
+        <ul class="tags"><li><span class="fr">C#</span><span class="en">C#</span></li><li><span class="fr">Unity</span><span class="en">Unity</span></li></ul>
+      </div>
+      <div class="groupe">
+        <div class="titre"><span class="fr">WEB</span><span class="en">WEB</span></div>
+        <ul class="tags"><li><span class="fr">React</span><span class="en">React</span></li><li><span class="fr">Node.js</span><span class="en">Node.js</span></li><li><span class="fr">Symfony</span><span class="en">Symfony</span></li><li><span class="fr">HTML/CSS</span><span class="en">HTML/CSS</span></li><li><span class="fr">JWT</span><span class="en">JWT</span></li></ul>
+      </div>
+      <div class="groupe">
+        <div class="titre"><span class="fr">BASES DE DONNÉES</span><span class="en">DATABASES</span></div>
+        <ul class="tags"><li><span class="fr">PostgreSQL</span><span class="en">PostgreSQL</span></li><li><span class="fr">Oracle</span><span class="en">Oracle</span></li><li><span class="fr">MariaDB</span><span class="en">MariaDB</span></li></ul>
+      </div>
+      <div class="groupe">
+        <div class="titre"><span class="fr">INTELLIGENCE ARTIFICIELLE</span><span class="en">ARTIFICIAL INTELLIGENCE</span></div>
+        <ul class="tags"><li><span class="fr">Cours d'IA</span><span class="en">AI courses</span></li><li><span class="fr">Développement assisté par IA</span><span class="en">AI-assisted development</span></li></ul>
+      </div>
+      <div class="groupe">
+        <div class="titre"><span class="fr">SYSTÈMES ET OUTILS</span><span class="en">SYSTEMS AND TOOLS</span></div>
+        <ul class="tags"><li><span class="fr">Linux</span><span class="en">Linux</span></li><li><span class="fr">Visual Studio Code</span><span class="en">Visual Studio Code</span></li><li><span class="fr">Git</span><span class="en">Git</span></li><li><span class="fr">GitHub</span><span class="en">GitHub</span></li><li><span class="fr">GitLab</span><span class="en">GitLab</span></li></ul>
+      </div>
+      <div class="groupe">
+        <div class="titre"><span class="fr">CONCEPTION</span><span class="en">DESIGN</span></div>
+        <ul class="tags"><li><span class="fr">UML</span><span class="en">UML</span></li><li><span class="fr">Merise (MCD, MLD)</span><span class="en">Merise (MCD, MLD)</span></li></ul>
+      </div>
+      <div class="groupe">
+        <div class="titre"><span class="fr">MÉTHODES</span><span class="en">METHODS</span></div>
+        <ul class="tags"><li><span class="fr">Agile (Scrum, Kanban)</span><span class="en">Agile (Scrum, Kanban)</span></li><li><span class="fr">Planification (Gantt)</span><span class="en">Planning (Gantt)</span></li></ul>
+      </div>
+      <div class="groupe">
+        <div class="titre"><span class="fr">TESTS</span><span class="en">TESTING</span></div>
+        <ul class="tags"><li><span class="fr">Tests unitaires</span><span class="en">Unit testing</span></li><li><span class="fr">Bruno (tests d'API)</span><span class="en">Bruno (API testing)</span></li></ul>
+      </div>
+  </div>
+
+  <div class="boite panneau" id="contact" hidden>
+    <h2>CONTACT</h2>
+    <p class="fr">Une question, une idée ? Écris-moi.</p><p class="en">A question, an idea? Write to me.</p>
+    <dl class="infos"><dt><span class="fr">E-mail</span><span class="en">Email</span></dt><dd><a href="mailto:adnan.chlabi47@gmail.com">adnan.chlabi47@gmail.com</a></dd><dt><span class="fr">Téléphone</span><span class="en">Phone</span></dt><dd><a href="tel:+33749251184">07 49 25 11 84</a></dd><dt><span class="fr">Lieu</span><span class="en">Location</span></dt><dd>Castres (81), France</dd></dl>
+    <!-- Pour ajouter GitHub ou LinkedIn : copie une ligne <dt>/<dd> dans la liste ci-dessus -->
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
